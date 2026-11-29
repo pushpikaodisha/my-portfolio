@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pushpika Odisha — Full-Stack Developer Portfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="logo" href="#top">Pushpika<span>.dev</span></a>
+      <button id="navToggle" class="icon-btn mobile-only" type="button" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav id="siteNav" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Capabilities</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeBtn" class="theme-pill" type="button">Light Mode</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <span class="eyebrow">Full-Stack Software Engineer · Sri Lanka</span>
+        <h1>Engineering resilient web platforms, APIs &amp; interactive interfaces.</h1>
+        <p>Focused on modular PHP &amp; Node.js backend architecture, cryptographic auditability, TypeScript rigor, and high-craft responsive frontend experiences.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn primary">Explore Selected Work</a>
+          <a href="https://github.com/pushpikaodisha" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub Profile</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-header">
+          <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+          <span class="panel-title">system-profile.json</span>
+        </div>
+        <pre class="panel-code">{
+  "engineer": "Pushpika Odisha",
+  "focus": ["Full-Stack Web", "Backend APIs", "UI Engineering"],
+  "languages": ["TypeScript", "PHP 8+", "JavaScript ES6+", "SQL"],
+  "principles": ["Clean Architecture", "Zero Bloat", "Security First"]
+}</pre>
+      </div>
+    </section>
+
+    <section id="projects" class="section shell">
+      <div class="section-header">
+        <div>
+          <h2>Featured Engineering Work</h2>
+          <p>Filter projects by architecture layer or inspect implementation details.</p>
+        </div>
+        <div class="filter-group" role="tablist" aria-label="Project Filter">
+          <button class="filter-chip active" data-filter="all" type="button">All</button>
+          <button class="filter-chip" data-filter="backend" type="button">Backend &amp; Security</button>
+          <button class="filter-chip" data-filter="fullstack" type="button">Full-Stack SaaS</button>
+          <button class="filter-chip" data-filter="frontend" type="button">Interactive UI</button>
+        </div>
+      </div>
+
+      <div id="projectGrid" class="project-grid"></div>
+    </section>
+
+    <section id="skills" class="section shell">
+      <div class="section-header">
+        <div>
+          <h2>Core Engineering Capabilities</h2>
+          <p>Production technologies used across full-stack delivery pipelines.</p>
+        </div>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Backend Architecture</h3>
+          <p>RESTful MVC services in PHP 8+, Node.js 22 ESM servers, PDO SQLite/MySQL transactions, CSRF &amp; RBAC session boundaries.</p>
+          <div class="tags"><span>PHP 8.3</span><span>Node.js</span><span>SQLite / MySQL</span></div>
+        </article>
+        <article class="skill-card">
+          <h3>Frontend Systems</h3>
+          <p>Strict TypeScript ES2022 modules, accessible semantic HTML5, responsive CSS Grid layouts, and zero-dependency Vanilla ES6+ state.</p>
+          <div class="tags"><span>TypeScript</span><span>HTML5 / CSS3</span><span>Web Audio &amp; Canvas</span></div>
+        </article>
+        <article class="skill-card">
+          <h3>Verification &amp; Security</h3>
+          <p>Automated integration suites, RFC 6962 cryptographic Merkle proofs, parameterized queries, and strict XSS escaping.</p>
+          <div class="tags"><span>Merkle Proofs</span><span>Ed25519</span><span>CI Automation</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="timeline" class="section shell">
+      <div class="section-header">
+        <div>
+          <h2>Engineering Milestones</h2>
+          <p>Recent platform standardization and architecture highlights.</p>
+        </div>
+      </div>
+      <div class="timeline-list">
+        <div class="timeline-item">
+          <span class="year">2026</span>
+          <div>
+            <h3>Multi-Repository Platform Standardization</h3>
+            <p>Unified documentation blueprints, live browser telemetry captures, security hardening, and smoke test harnesses across 30+ public repositories.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="year">2025</span>
+          <div>
+            <h3>Zero-Dependency Node &amp; PHP Systems</h3>
+            <p>Engineered standalone cryptographic notaries, real-time SSE device monitors, and enterprise RBAC approval pipelines without framework overhead.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section shell">
+      <div class="contact-card">
+        <div class="contact-info">
+          <h2>Start a Conversation</h2>
+          <p>Looking to collaborate on web platforms, backend systems, or developer tooling? Send an inquiry directly.</p>
+          <p class="direct-link">Email: <a href="mailto:pushpikaodisha.contact@gmail.com">pushpikaodisha.contact@gmail.com</a></p>
+        </div>
+        <form id="contactForm" class="contact-form" novalidate>
+          <input type="text" id="senderName" placeholder="Your Name" required>
+          <input type="email" id="senderEmail" placeholder="Email Address" required>
+          <textarea id="senderMessage" rows="4" placeholder="Project details or inquiry..." required></textarea>
+          <button type="submit" class="btn primary">Send Inquiry</button>
+          <p id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="projectModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-box">
+      <button id="modalClose" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      <span id="modalCategory" class="eyebrow"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalSummary"></p>
+      <div id="modalHighlights" class="modal-highlights"></div>
+      <div id="modalTags" class="tags"></div>
+      <div class="modal-footer">
+        <a id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn primary">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>&copy; 2026 Pushpika Odisha</span>
+      <a href="https://github.com/pushpikaodisha" target="_blank" rel="noopener noreferrer">github.com/pushpikaodisha</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
